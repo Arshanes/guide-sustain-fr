@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101725">
+  <meta name="description" content="Préparer un build combat sustain sur WarEra en six étapes avec le simulateur de combat.">
+  <title>Combat sustain — WarEra FR</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      if (localStorage.getItem('warera-theme') === 'light') {
+        document.documentElement.dataset.theme = 'light';
+      }
+    } catch {}
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#tutoriel">Aller au tutoriel</a>
+  <header class="site-header" id="haut">
+    <div class="header-inner">
+      <a class="brand" href="#haut" aria-label="WarEra, retour en haut">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span>WARERA <small>GUIDE FR</small></span>
+      </a>
+      <h1 class="header-title">Guide de build <span class="accent">combat sustain</span> pour se battre sans se ruiner</h1>
+      <div class="header-actions">
+        <a class="header-link" href="#couts">Les coûts</a>
+        <button class="theme-switch" id="theme-switch" type="button" aria-pressed="false" aria-label="Activer le thème clair" title="Changer de thème">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">Clair</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <p class="sustain-notice notice-with-icon"><img src="pill.webp" width="48" height="48" alt=""><span><strong>Attention</strong> — Un build combat sustain nécessite <strong>obligatoirement</strong> de prendre une pill avant de combattre.</span></p>
+      <p class="sustain-notice notice-with-icon"><svg class="alliance-icon" width="48" height="48" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M11 6H14L17.29 2.7A1 1 0 0 1 18.71 2.7L21.29 5.29A1 1 0 0 1 21.29 6.7L19 9H11V11A1 1 0 0 1 10 12A1 1 0 0 1 9 11V8A2 2 0 0 1 11 6M5 11V15L2.71 17.29A1 1 0 0 0 2.71 18.7L5.29 21.29A1 1 0 0 0 6.71 21.29L11 17H15A1 1 0 0 0 16 16V15H17A1 1 0 0 0 18 14V13H19A1 1 0 0 0 20 12V11H13V12A2 2 0 0 1 11 14H9A2 2 0 0 1 7 12V9Z"></path></svg><span><strong>À retenir</strong> — Un build sustain peut cesser de l’être du jour au lendemain. Les variations des prix du marché et les gains ou pertes de SR de ton alliance peuvent modifier sa rentabilité. Relance régulièrement la simulation pour vérifier que ton build respecte toujours ton objectif de coût.</span></p>
+      <a class="button" href="https://sim.warera.app/combat" target="_blank" rel="noopener noreferrer">Ouvrir le simulateur <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <div id="tutoriel" class="guide">
+      <section class="step" id="etape-1" aria-labelledby="title-1">
+        <div class="step-copy">
+          <h2 id="title-1"><span class="step-number">1</span> Sélectionne ton joueur</h2>
+          <p>Recherche ton pseudo dans le simulateur et sélectionne ton profil.</p>
+        </div>
+        <a class="shot-link" href="etape_1_selectionner_joueur.png" aria-label="Agrandir la capture de sélection du joueur">
+          <img src="etape_1_selectionner_joueur.png" width="613" height="340" alt="Recherche du joueur et sélection de son profil.">
+          <span class="zoom-label" aria-hidden="true">⌕ Agrandir</span>
+        </a>
+      </section>
+
+      <section class="step" id="etape-2" aria-labelledby="title-2">
+        <div class="step-copy">
+          <h2 id="title-2"><span class="step-number">2</span> Règle tes bonus</h2>
+          <p>Dans <strong>Bonuses</strong>, renseigne les bonus attendus en bataille (pays, QG, bunker, base, alliance, etc.).</p>
+        </div>
+        <a class="shot-link" href="etape_2_affecter_bonus_attendus.png" aria-label="Agrandir la capture des bonus">
+          <img src="etape_2_affecter_bonus_attendus.png" width="637" height="421" alt="Exemple de configuration du panneau Bonuses." loading="lazy">
+          <span class="zoom-label" aria-hidden="true">⌕ Agrandir</span>
+        </a>
+      </section>
+
+      <section class="step" id="etape-3" aria-labelledby="title-3">
+        <div class="step-copy">
+          <h2 id="title-3"><span class="step-number">3</span> Ouvre l’Optimizer</h2>
+          <p>Clique sur <strong>Optimizer</strong> en haut du simulateur.</p>
+        </div>
+        <a class="shot-link" href="etape_3_se_rendre_sur_optimizer.png" aria-label="Agrandir la capture du bouton Optimizer">
+          <img src="etape_3_se_rendre_sur_optimizer.png" width="485" height="217" alt="Bouton Optimizer dans la barre supérieure." loading="lazy">
+          <span class="zoom-label" aria-hidden="true">⌕ Agrandir</span>
+        </a>
+      </section>
+
+      <section class="step" id="etape-4" aria-labelledby="title-4">
+        <div class="step-copy">
+          <h2 id="title-4"><span class="step-number">4</span> Lance la recherche</h2>
+          <dl class="settings">
+            <div><dt>Maximise</dt><dd>Damage</dd></div>
+            <div><dt>Window</dt><dd>On Pill</dd></div>
+            <div><dt>What to optimise</dt><dd>Gear</dd></div>
+            <div><dt>Min Damage</dt><dd>Any</dd></div>
+            <div><dt>Max Ask</dt><dd class="accent">30 G/1M</dd></div>
+          </dl>
+          <p class="note">30G/1M est un exemple à adapter selon les primes et contrats fournis.</p>
+          <p class="note">Pour créer un tout nouveau build combat, tu peux choisir <strong>Full</strong> dans What to optimise et <strong>Search</strong> dans Economic Tree.</p>
+          <p>Clique sur <strong class="accent">Run Search</strong>.</p>
+        </div>
+        <a class="shot-link tall-shot" href="etape_4_remplir_parametres_puis_run_search.png" aria-label="Agrandir la capture des réglages de recherche">
+          <img src="etape_4_remplir_parametres_puis_run_search.png" width="540" height="892" alt="Genetic Optimizer avec les réglages Damage, On Pill, Gear et Max Ask 30 G par million." loading="lazy">
+          <span class="zoom-label" aria-hidden="true">⌕ Agrandir</span>
+        </a>
+      </section>
+
+      <section class="step" id="etape-5" aria-labelledby="title-5">
+        <div class="step-copy">
+          <h2 id="title-5"><span class="step-number">5</span> Applique le premier build</h2>
+          <p>Choisis le build <strong>#1 (Max DMG)</strong>. Vérifie le coût (<strong>Ask / 1M</strong>) et le solde journalier (<strong>Per day</strong>), puis clique sur <strong>Apply</strong>.</p>
+          <p class="note">Même si <strong>Per day</strong> est négatif, la perte peut être compensée par une prime correspondant à l’<strong>Ask / 1M</strong>, soit environ 30 G par million de dégâts dans cet exemple.</p>
+        </div>
+        <a class="shot-link" href="etape_5_selectionner_premier_build_affiche.png" aria-label="Agrandir la capture du premier build">
+          <img src="etape_5_selectionner_premier_build_affiche.png" width="586" height="467" alt="Premier résultat de l’Optimizer et bouton Apply." loading="lazy">
+          <span class="zoom-label" aria-hidden="true">⌕ Agrandir</span>
+        </a>
+      </section>
+
+      <section class="step last-step" id="etape-6" aria-labelledby="title-6">
+        <div class="step-copy">
+          <h2 id="title-6"><span class="step-number">6</span> Prépare tes achats</h2>
+          <p><strong>Gear</strong> — achète les pièces avec la rareté et les statistiques indiquées.</p>
+          <p><strong>Balance</strong> — consulte les lignes <strong>Weapon</strong> et <strong>Armor</strong> pour connaître le nombre de pièces qui devraient casser (broken). Prévois les quantités nécessaires, soit <strong>7 armes et 3 armures</strong> dans cet exemple.</p>
+        </div>
+        <div class="shots">
+          <a class="shot-link" href="etape_6_acheter_equipement_stats_indiquees.png" aria-label="Agrandir la capture des pièces du build">
+            <img src="etape_6_acheter_equipement_stats_indiquees.png" width="647" height="323" alt="Pièces d’équipement et statistiques à rechercher sur le marché." loading="lazy">
+            <span class="zoom-label" aria-hidden="true">⌕ Agrandir</span>
+          </a>
+          <a class="shot-link" href="etape_6_acheter_quantite_indiquee.png" aria-label="Agrandir la capture du bilan des casses">
+            <img src="etape_6_acheter_quantite_indiquee.png" width="633" height="275" alt="Lignes Weapon et Armor dans Balance, avec le nombre de pièces cassées prévu." loading="lazy">
+            <span class="zoom-label" aria-hidden="true">⌕ Agrandir</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <details class="costs" id="couts">
+      <summary>Comprendre les coûts <span class="optional">Optionnel</span></summary>
+      <div class="cost-body">
+        <p>Exemple de bilan sur 8 h avec le build des captures.</p>
+        <dl class="balance">
+          <div><dt>Revenus de combat</dt><dd class="positive">+1 235 G</dd></div>
+          <div><dt>Dépenses de combat</dt><dd class="negative">−1 703 G</dd></div>
+          <div class="total"><dt>Perte nette de combat</dt><dd class="negative">−468 G</dd></div>
+          <div><dt>Revenus économiques</dt><dd class="positive">+325 G</dd></div>
+          <div class="total"><dt>Solde journalier</dt><dd class="negative">−143 G</dd></div>
+        </dl>
+        <p>La perte de 143 G est couverte par la prime attendue : <strong>4,9 M × 30 G/M = 147 G</strong>. Le bilan journalier est donc quasiment neutre (+4 G).</p>
+        <p>Renseigne la prime attendue dans le champ <strong>Bounty / 1M</strong> (ici 30 G par million) pour vérifier que la perte nette (<strong>Net Loss</strong>) est compensée par les revenus économiques affichés à gauche du simulateur.</p>
+        <a class="shot-link" href="annexe_1_explication_cout.png" aria-label="Agrandir la capture du bilan">
+          <img src="annexe_1_explication_cout.png" width="997" height="631" alt="Bilan de simulation sur 8 heures avec les recettes, les dépenses et la perte nette." loading="lazy">
+          <span class="zoom-label" aria-hidden="true">⌕ Agrandir</span>
+        </a>
+      </div>
+    </details>
+  </main>
+
+  <footer class="footer"><span>Tutoriel communautaire WarEra FR</span><a href="#haut">Retour en haut ↑</a></footer>
+
+  <dialog id="image-dialog" class="image-dialog" aria-label="Aperçu de la capture">
+    <div class="dialog-header"><p id="image-caption"></p><form method="dialog"><button class="dialog-close" aria-label="Fermer l’aperçu">✕</button></form></div>
+    <img id="dialog-image" alt="">
+  </dialog>
+</body>
+</html>
